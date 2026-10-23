@@ -1,6 +1,7 @@
 venv*/
 __pycache__/
 *.pyc
+cisstLog*.txt
 
 # ROS 2 / colcon build artifacts
 build/
