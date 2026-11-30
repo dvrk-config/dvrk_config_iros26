@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
+
 """Start the dual-MTM/dual-PSM dVRK system with OAK and a GooVis display."""
 
 from pathlib import Path

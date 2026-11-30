@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
+
 cmake_minimum_required(VERSION 3.16)
 project(dvrk_config_iros26 VERSION 0.1.0)
 
@@ -54,5 +57,7 @@ install(
   DIRECTORY launch
   DESTINATION share/${PROJECT_NAME}
 )
+
+install(FILES LICENSE DESTINATION share/${PROJECT_NAME})
 
 ament_package()

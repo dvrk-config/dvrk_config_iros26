@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
+
 """Run physical MTMs/GooVis and Meta OpenXR against one PyBullet patient cart."""
 
 from pathlib import Path

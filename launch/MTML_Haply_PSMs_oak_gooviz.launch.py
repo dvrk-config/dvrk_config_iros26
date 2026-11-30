@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
+
 """Start MTML and a Haply MTMR with dual PSMs, OAK, and a GooVis display."""
 
 from pathlib import Path

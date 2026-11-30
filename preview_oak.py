@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
+
 """
 Preview side-by-side stereo stream from an OAK USB camera using DepthAI and GStreamer glimagesink.
 """

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
+
 """Run physical PSM1/PSM2 from sawOpenXR with OAK stereo video."""
 
 from pathlib import Path

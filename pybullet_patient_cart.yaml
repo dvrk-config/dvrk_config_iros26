@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 renderer: egl
 headless: true
 command_queue_capacity: 32

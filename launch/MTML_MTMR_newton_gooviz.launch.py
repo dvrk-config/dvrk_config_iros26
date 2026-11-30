@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
+
 """Run physical MTMs and pedals with the Newton virtual patient cart and GooVis."""
 
 from pathlib import Path
